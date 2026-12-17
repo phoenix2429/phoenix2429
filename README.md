@@ -32,6 +32,6 @@ Live Stats
 GitHub Followers: 0
 GitHub Repos: 27
 GitHub Public Repos: 27
-LeetCode Solved: N/A
-Last Updated: 17-12-2026 03:33:01 AM
+LeetCode Solved: 206
+Last Updated: 17-12-2026 08:28:57 AM
 
