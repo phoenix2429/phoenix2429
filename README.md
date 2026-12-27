@@ -30,8 +30,8 @@ Contacts
 
 Live Stats
 GitHub Followers: 0
-GitHub Repos: 27
-GitHub Public Repos: 27
+GitHub Repos: 0
+GitHub Public Repos: 0
 LeetCode Solved: 206
-Last Updated: 27-12-2026 12:19:14 PM
+Last Updated: 27-12-2026 07:42:09 PM
 
